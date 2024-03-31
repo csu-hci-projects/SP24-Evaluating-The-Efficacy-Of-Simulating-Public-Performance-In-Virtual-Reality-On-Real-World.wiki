@@ -8,8 +8,20 @@ Wrote the paper, mainly the methodology and formatting fixes. Created the README
 ### Jake: 
 Wrote the paper, mainly introduction and related works.
 
+> _Experiment design and decision making is equal among all three members._
+
+***
+
 # Future contribution
 
+### Nicolo: 
+Will continue as primary programmer and designer for the VR environment.
+
+### Erik: 
+Will be split, mostly writing the paper but will assist Nicolo in changes to the VR environment or codebase. 
+
+### Jake: 
+Will be the primary writer of the paper.
 
 # Meetings
 
