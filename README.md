@@ -25,5 +25,8 @@ Will be the primary writer of the paper.
 
 # Meetings
 
+The team has met in-person 3 times since the project proposal and communicates weekly about the project over email and text.
+We plan to continue weekly communication and most likely increase the in-person meeting frequency. 
+
 ## Video Link
 https://www.youtube.com/watch?v=bvE4Gk56kG0
