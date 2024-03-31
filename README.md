@@ -6,7 +6,7 @@ Developed the environment in Unity as well as set up the Oculus and integrated i
 Wrote the paper, mainly the methodology and formatting fixes. Created the README file, and submitted the first Checkpoint.
 
 ### Jake: 
-Wrote the paper, mainly introduction and related works.
+Wrote the paper, mainly introduction and related works. Created all citations in Overleaf.
 
 > _Experiment design and decision making is equal among all three members._
 
